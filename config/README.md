@@ -1,6 +1,6 @@
 # config
 
-完整说明见 [doc/readme/config_readme.md](../doc/readme/config_readme.md)。
+环境、数据、训练和评价的完整运行步骤见 [实验复现指南](../docs/reproduction.md)。项目概览见 [README](../README.md)。
 
 ```text
 config/
