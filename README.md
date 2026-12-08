@@ -11,6 +11,8 @@ Industrial Computer Vision · Instance Segmentation · Geometric Matching
 ![YOLO26m-seg](https://img.shields.io/badge/Segmentation-YOLO26m--seg-475569)
 [![MIT License](https://img.shields.io/badge/License-MIT-2F855A)](LICENSE)
 
+**简体中文** | [English](README_EN.md)
+
 [算法速览](#算法速览) · [成果展示](#成果展示) · [核心算法](#核心算法) · [实验结果](#实验结果) · [快速开始](#快速开始) · [实验复现](docs/reproduction.md)
 
 </div>
