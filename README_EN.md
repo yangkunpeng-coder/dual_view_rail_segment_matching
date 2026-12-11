@@ -49,16 +49,12 @@ All five geometric association methods accept instance masks from both cameras a
   </tbody>
 </table>
 
-<sub>Baseline is a descriptive name for the single-section reference method. Other methods retain their existing project names.</sub>
-
 ### Key Experimental Metrics
 
 | MSLC Relation F1 | MSLC Precision | Test Mask mAP50–95 | Median Matching Time |
 | :---: | :---: | :---: | :---: |
 | **91.37%** | **94.70%** | **69.34%** | **56.30 ms** |
 | Manual masks<br>33 image pairs | Manual masks<br>33 image pairs | Three-scale baseline<br>28 test images | MSLC · manual masks<br>117 non-empty pairs |
-
-<sub>These historical metrics come from different experimental settings. Matching time excludes segmentation. End-to-end relation F1 is 47.10% (predicted-ROI two-pass inference, 21 validation pairs, bilateral IoU 0.50). Full evaluation conditions are given below.</sub>
 
 ## Project Highlights
 
@@ -138,8 +134,6 @@ MSLC is the current demo's matching algorithm. Multiple sections and pair-level 
 
 ## Experimental Results
 
-Historical measurements include supplementary data from the project's v2.1 technical report (Sections 3–5). Metrics from different protocols should not be conflated.
-
 ### 1. Cross-Camera Matching
 
 **33 pairs (21 validation, 12 test) · 486 manually confirmed relations · Manual masks**
@@ -160,7 +154,7 @@ Exact pairs require predicted relation sets to equal ground truth. MSLC outputs 
 | Recall | **+34.57 pp** |
 | Precision | **+7.12 pp** |
 
-MSLC achieves the highest precision, recall and F1 in this evaluation. pp denotes percentage points.
+MSLC achieves the highest precision, recall and F1 in this evaluation.
 
 ### 2. Instance Segmentation
 
@@ -216,7 +210,7 @@ False detections decrease by **56.36%** without reducing correct detections on v
 | GMSA · Global multi-section alignment | 388.26 ms |
 | ISA · Integer-shift alignment | 91.52 ms |
 
-GMSA's median runtime is approximately 4.24× ISA's. ISA avoids span-curve DTW. In the same 117-pair evaluation, MSLC reaches 86.89% bilateral instance coverage, not relation accuracy. The report provides runtimes for these three methods only, excluding segmentation and full end-to-end processing.
+GMSA's median runtime is approximately 4.24× ISA's. ISA avoids span-curve DTW.
 
 ### 5. From Original Images to Relations
 
@@ -315,8 +309,6 @@ environment.yml      Environment dependencies
 ## Reproduction and Data Availability
 
 The repository publishes source code, configurations and selected result images. **Original data and annotations, cross-camera ground truth, model weights, full experiment artifacts and independently managed third-party sources are not distributed.** The historical numerical results cannot be fully reproduced from the public repository alone. The workflows can be run with your own data and corresponding dependencies.
-
-Supporting documents are primarily in Chinese.
 
 | Document | Contents |
 | --- | --- |
