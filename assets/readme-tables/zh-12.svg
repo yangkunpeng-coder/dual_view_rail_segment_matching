@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="200" viewBox="0 0 540 200" role="img" aria-labelledby="t d">
+<title id="t">5. 从原图到匹配关系</title>
+<desc id="d">推理方式; 双侧 IoU; F1; Precision; Recall; 正确关系数. 原图单遍; 0.50; 44.05%; 65.32%; 33.24%; 113. 预测 ROI 二遍; 0.50; 47.10%; 61.32%; 38.24%; 130. 原图单遍; 0.75; 30.02%; 44.51%; 22.65%; 77. 预测 ROI 二遍; 0.75; 38.77%; 50.47%; 31.47%; 107</desc>
+<line x1="0" y1="5" x2="540" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="540" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">推理方式</text>
+<text x="150.8" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">双侧 IoU</text>
+<text x="232.8" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">F1</text>
+<text x="318.2" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Precision</text>
+<text x="403.5" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Recall</text>
+<text x="492.2" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">正确关系数</text>
+<line x1="0" y1="42" x2="540" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">原图单遍</text>
+<text x="150.8" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">0.50</text>
+<text x="232.8" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">44.05%</text>
+<text x="318.2" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">65.32%</text>
+<text x="403.5" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">33.24%</text>
+<text x="492.2" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">113</text>
+<line x1="0" y1="80" x2="540" y2="80" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">预测 ROI 二遍</text>
+<text x="150.8" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">0.50</text>
+<text x="232.8" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">47.10%</text>
+<text x="318.2" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">61.32%</text>
+<text x="403.5" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">38.24%</text>
+<text x="492.2" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">130</text>
+<line x1="0" y1="118" x2="540" y2="118" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="139.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">原图单遍</text>
+<text x="150.8" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">0.75</text>
+<text x="232.8" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">30.02%</text>
+<text x="318.2" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">44.51%</text>
+<text x="403.5" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">22.65%</text>
+<text x="492.2" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">77</text>
+<line x1="0" y1="156" x2="540" y2="156" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="177.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">预测 ROI 二遍</text>
+<text x="150.8" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">0.75</text>
+<text x="232.8" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">38.77%</text>
+<text x="318.2" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">50.47%</text>
+<text x="403.5" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">31.47%</text>
+<text x="492.2" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">107</text>
+<line x1="0" y1="194" x2="540" y2="194" stroke="#555b61" stroke-width="1.25"/>
+</svg>

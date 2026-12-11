@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="162" viewBox="0 0 540 162" role="img" aria-labelledby="t d">
+<title id="t">实验复现与数据说明</title>
+<desc id="d">文档; 内容. 实验复现指南; 环境配置、第三方版本、数据准备、分割训练、匹配评价与 Demo. 配置说明; 配置目录及主要用途. 成果展示; 原始精选结果图及图例</desc>
+<line x1="0" y1="5" x2="540" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="540" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">文档</text>
+<text x="124.8" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">内容</text>
+<line x1="0" y1="42" x2="540" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">实验复现指南</text>
+<text x="124.8" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">环境配置、第三方版本、数据准备、分割训练、匹配评价与 Demo</text>
+<line x1="0" y1="80" x2="540" y2="80" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">配置说明</text>
+<text x="124.8" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">配置目录及主要用途</text>
+<line x1="0" y1="118" x2="540" y2="118" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="139.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">成果展示</text>
+<text x="124.8" y="139.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">原始精选结果图及图例</text>
+<line x1="0" y1="156" x2="540" y2="156" stroke="#555b61" stroke-width="1.25"/>
+</svg>

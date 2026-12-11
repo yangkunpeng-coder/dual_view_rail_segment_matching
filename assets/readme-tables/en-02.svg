@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="778" height="156" viewBox="0 0 778 156" role="img" aria-labelledby="t d">
+<title id="t">Key Experimental Metrics</title>
+<desc id="d">MSLC relation
+F1; MSLC
+precision; Test Mask
+mAP50–95; Median matching
+time. 91.37%
+
+Manual masks · 33 pairs; 94.70%
+
+Manual masks · 33 pairs; 69.34%
+
+Three-scale baseline · 28 test images; 56.30 ms
+
+MSLC · 117 non-empty pairs</desc>
+<line x1="0" y1="5" x2="777.58" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="777.58" height="54" fill="#f1f3f5"/>
+<text x="91.9" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">MSLC relation</text>
+<text x="91.9" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">F1</text>
+<text x="275.7" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">MSLC</text>
+<text x="275.7" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">precision</text>
+<text x="470.1" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Test Mask</text>
+<text x="470.1" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">mAP50–95</text>
+<text x="675.1" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Median matching</text>
+<text x="675.1" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">time</text>
+<line x1="0" y1="60" x2="777.58" y2="60" stroke="#555b61" stroke-width="1.25"/>
+<text x="91.9" y="89.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">91.37%</text>
+<text x="91.9" y="107.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="91.9" y="125.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Manual masks · 33 pairs</text>
+<text x="275.7" y="89.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">94.70%</text>
+<text x="275.7" y="107.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="275.7" y="125.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Manual masks · 33 pairs</text>
+<text x="470.1" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">69.34%</text>
+<text x="470.1" y="98.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="470.1" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Three-scale baseline · 28</text>
+<text x="470.1" y="134.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">test images</text>
+<text x="675.1" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">56.30 ms</text>
+<text x="675.1" y="98.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="675.1" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">MSLC · 117 non-empty</text>
+<text x="675.1" y="134.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">pairs</text>
+<line x1="0" y1="150" x2="777.58" y2="150" stroke="#555b61" stroke-width="1.25"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="356" viewBox="0 0 540 356" role="img" aria-labelledby="t d">
+<title id="t">2. Instance Segmentation</title>
+<desc id="d">Segmentation Method; Validation; Test. mAP50; mAP50–95; mAP50; mAP50–95. YOLO26m-seg three-scale baseline; 87.29%; 62.23%; 94.57%; 69.34%. Three-scale + centerline supervision; 86.70%; 62.58%; 91.15%; 69.05%. Three-scale + centerline &amp; Dice; 90.22%; 63.74%; 91.78%; 68.56%. YOLO26m-seg P2 four-scale; 71.16%; 41.07%; 76.78%; 48.80%. SAM3 · steel rail; 30.29%; 14.94%; 58.39%; 31.37%</desc>
+<line x1="0" y1="5" x2="540" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="540" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Segmentation Method</text>
+<text x="262.1" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Validation</text>
+<text x="447.4" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Test</text>
+<line x1="0" y1="42" x2="540" y2="42" stroke="#d7dadd" stroke-width="0.7"/>
+<rect x="0" y="42" width="540" height="36" fill="#f1f3f5"/>
+<text x="214.3" y="62.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">mAP50</text>
+<text x="307.0" y="62.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">mAP50–95</text>
+<text x="399.6" y="62.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">mAP50</text>
+<text x="492.2" y="62.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">mAP50–95</text>
+<line x1="0" y1="78" x2="540" y2="78" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">YOLO26m-seg</text>
+<text x="12.0" y="116.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">three-scale baseline</text>
+<text x="214.3" y="107.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">87.29%</text>
+<text x="307.0" y="107.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">62.23%</text>
+<text x="399.6" y="107.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">94.57%</text>
+<text x="492.2" y="107.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">69.34%</text>
+<line x1="0" y1="132" x2="540" y2="132" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Three-scale +</text>
+<text x="12.0" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">centerline</text>
+<text x="12.0" y="188.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">supervision</text>
+<text x="214.3" y="170.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">86.70%</text>
+<text x="307.0" y="170.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">62.58%</text>
+<text x="399.6" y="170.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">91.15%</text>
+<text x="492.2" y="170.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">69.05%</text>
+<line x1="0" y1="204" x2="540" y2="204" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Three-scale +</text>
+<text x="12.0" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">centerline &amp; Dice</text>
+<text x="214.3" y="233.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">90.22%</text>
+<text x="307.0" y="233.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">63.74%</text>
+<text x="399.6" y="233.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">91.78%</text>
+<text x="492.2" y="233.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">68.56%</text>
+<line x1="0" y1="258" x2="540" y2="258" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">YOLO26m-seg P2</text>
+<text x="12.0" y="296.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">four-scale</text>
+<text x="214.3" y="287.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">71.16%</text>
+<text x="307.0" y="287.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">41.07%</text>
+<text x="399.6" y="287.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">76.78%</text>
+<text x="492.2" y="287.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">48.80%</text>
+<line x1="0" y1="312" x2="540" y2="312" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="333.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">SAM3 · steel rail</text>
+<text x="214.3" y="333.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">30.29%</text>
+<text x="307.0" y="333.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">14.94%</text>
+<text x="399.6" y="333.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">58.39%</text>
+<text x="492.2" y="333.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">31.37%</text>
+<line x1="0" y1="350" x2="540" y2="350" stroke="#555b61" stroke-width="1.25"/>
+</svg>

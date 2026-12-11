@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img" aria-labelledby="t d">
+<title id="t">Project Highlights</title>
+<desc id="d">Area; Contribution. Data engineering; Define valid work regions, pair images before splitting by acquisition group and time. None of the 117 checked complete pairs crosses dataset splits.. Geometry-aware segmentation; Explore centerline auxiliary supervision, per-instance soft Dice and high-resolution P2 on YOLO26m-seg, using morphology diagnostics for model selection.. In-house cross-view association; Five geometric methods using ordering, spacing, multi-section structure and ambiguity margins for partial one-to-one matching.. Manual ground truth; An association annotation tool supports per-rail confirmation, reassignment and ambiguity recording. The evaluation contains 486 manually confirmed relations across 33 pairs.. Experimental pipeline; Common mask interface for independent segmentation, manual-mask matching, end-to-end evaluation and postprocessing ablations.</desc>
+<line x1="0" y1="5" x2="719.5450000000001" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="719.5450000000001" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Area</text>
+<text x="251.5" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Contribution</text>
+<line x1="0" y1="42" x2="719.5450000000001" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Data engineering</text>
+<text x="251.5" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Define valid work regions, pair images before splitting by acquisition</text>
+<text x="251.5" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">group and time. None of the 117 checked complete pairs crosses</text>
+<text x="251.5" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">dataset splits.</text>
+<line x1="0" y1="114" x2="719.5450000000001" y2="114" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Geometry-aware segmentation</text>
+<text x="251.5" y="134.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Explore centerline auxiliary supervision, per-instance soft Dice and</text>
+<text x="251.5" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">high-resolution P2 on YOLO26m-seg, using morphology diagnostics for</text>
+<text x="251.5" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">model selection.</text>
+<line x1="0" y1="186" x2="719.5450000000001" y2="186" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="215.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">In-house cross-view association</text>
+<text x="251.5" y="206.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Five geometric methods using ordering, spacing, multi-section</text>
+<text x="251.5" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">structure and ambiguity margins for partial one-to-one matching.</text>
+<line x1="0" y1="240" x2="719.5450000000001" y2="240" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Manual ground truth</text>
+<text x="251.5" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">An association annotation tool supports per-rail confirmation,</text>
+<text x="251.5" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">reassignment and ambiguity recording. The evaluation contains 486</text>
+<text x="251.5" y="296.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">manually confirmed relations across 33 pairs.</text>
+<line x1="0" y1="312" x2="719.5450000000001" y2="312" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="341.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Experimental pipeline</text>
+<text x="251.5" y="332.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Common mask interface for independent segmentation, manual-mask</text>
+<text x="251.5" y="350.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">matching, end-to-end evaluation and postprocessing ablations.</text>
+<line x1="0" y1="366" x2="719.5450000000001" y2="366" stroke="#555b61" stroke-width="1.25"/>
+</svg>

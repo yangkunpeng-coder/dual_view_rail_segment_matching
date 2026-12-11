@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="138" viewBox="0 0 672 138" role="img" aria-labelledby="t d">
+<title id="t">核心实验指标</title>
+<desc id="d">MSLC 关系
+F1; MSLC
+精确率; 测试 Mask
+mAP50–95; 匹配函数
+中位耗时. 91.37%
+
+人工掩码 · 33 对图像; 94.70%
+
+人工掩码 · 33 对图像; 69.34%
+
+三尺度基线 · 28 张测试图; 56.30 ms
+
+MSLC · 117 个非空图对</desc>
+<line x1="0" y1="5" x2="671.7099999999999" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="671.7099999999999" height="54" fill="#f1f3f5"/>
+<text x="78.9" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">MSLC 关系</text>
+<text x="78.9" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">F1</text>
+<text x="236.6" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">MSLC</text>
+<text x="236.6" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">精确率</text>
+<text x="407.8" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">测试 Mask</text>
+<text x="407.8" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">mAP50–95</text>
+<text x="586.0" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">匹配函数</text>
+<text x="586.0" y="44.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">中位耗时</text>
+<line x1="0" y1="60" x2="671.7099999999999" y2="60" stroke="#555b61" stroke-width="1.25"/>
+<text x="78.9" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">91.37%</text>
+<text x="78.9" y="98.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="78.9" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">人工掩码 · 33 对图像</text>
+<text x="236.6" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">94.70%</text>
+<text x="236.6" y="98.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="236.6" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">人工掩码 · 33 对图像</text>
+<text x="407.8" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">69.34%</text>
+<text x="407.8" y="98.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="407.8" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">三尺度基线 · 28 张测试图</text>
+<text x="586.0" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">56.30 ms</text>
+<text x="586.0" y="98.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="586.0" y="116.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">MSLC · 117 个非空图对</text>
+<line x1="0" y1="132" x2="671.7099999999999" y2="132" stroke="#555b61" stroke-width="1.25"/>
+</svg>

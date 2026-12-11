@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="557" height="124" viewBox="0 0 557 124" role="img" aria-labelledby="t d">
+<title id="t">3. Mask Morphology Diagnostics and Deduplication Ablation</title>
+<desc id="d">Fixed-prediction validation ablation; Before; After IoU 0.65 Deduplication. False detections; 275; 120. Correct detections; 860; 860</desc>
+<line x1="0" y1="5" x2="557.3100000000001" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="557.3100000000001" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Fixed-prediction validation ablation</text>
+<text x="305.3" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Before</text>
+<text x="451.8" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">After IoU 0.65 Deduplication</text>
+<line x1="0" y1="42" x2="557.3100000000001" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">False detections</text>
+<text x="305.3" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">275</text>
+<text x="451.8" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">120</text>
+<line x1="0" y1="80" x2="557.3100000000001" y2="80" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Correct detections</text>
+<text x="305.3" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">860</text>
+<text x="451.8" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">860</text>
+<line x1="0" y1="118" x2="557.3100000000001" y2="118" stroke="#555b61" stroke-width="1.25"/>
+</svg>

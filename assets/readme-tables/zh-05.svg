@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="603" height="232" viewBox="0 0 603 232" role="img" aria-labelledby="t d">
+<title id="t">3. MSLC：多截面结构分组与局部共识钢轨匹配</title>
+<desc id="d">阶段; 核心计算. 多截面测量; 在 25%、50%、75% 高度提取两侧钢轨的横向几何位置及间距信息。. 候选对齐; 各截面分别构建候选映射与允许跳过实例的有序对齐路径。. 结构与局部共识; 统计单条关联的截面支持率，融合稳定大间距布局、局部间距与中心线趋势。. 最终匹配; 通过有序动态规划及删边裕度筛选部分一对一关系，保留未匹配或歧义记录。</desc>
+<line x1="0" y1="5" x2="602.5" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="602.5" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">阶段</text>
+<text x="134.5" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">核心计算</text>
+<line x1="0" y1="42" x2="602.5" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">多截面测量</text>
+<text x="134.5" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">在 25%、50%、75% 高度提取两侧钢轨的横向几何位置及间距信息。</text>
+<line x1="0" y1="80" x2="602.5" y2="80" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">候选对齐</text>
+<text x="134.5" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">各截面分别构建候选映射与允许跳过实例的有序对齐路径。</text>
+<line x1="0" y1="118" x2="602.5" y2="118" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="147.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">结构与局部共识</text>
+<text x="134.5" y="138.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">统计单条关联的截面支持率，融合稳定大间距布局、局部间距与中心线趋势</text>
+<text x="134.5" y="156.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">。</text>
+<line x1="0" y1="172" x2="602.5" y2="172" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="201.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">最终匹配</text>
+<text x="134.5" y="192.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">通过有序动态规划及删边裕度筛选部分一对一关系，保留未匹配或歧义记录</text>
+<text x="134.5" y="210.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">。</text>
+<line x1="0" y1="226" x2="602.5" y2="226" stroke="#555b61" stroke-width="1.25"/>
+</svg>

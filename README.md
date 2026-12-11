@@ -23,42 +23,81 @@ Industrial Computer Vision · Instance Segmentation · Geometric Matching
 
 五种几何关联方法均以南北两侧逐实例掩码为输入，输出允许跳过实例的有序一对一关系。点击算法缩写可查看对应源码。
 
-<table>
+<p align="center">
+  <img src="assets/readme-tables/zh-01.svg" alt="算法速览 — 表格 1">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
+<table align="center">
   <thead>
-    <tr><th align="left">算法名称</th><th align="left">核心原理与设计目标</th></tr>
+    <tr><th align="left">算法</th><th align="left">核心机制</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="middle"><strong>单截面几何匹配</strong><br><sub>Single-Section Geometric Matching</sub><br><a href="core_algorithm/matching/rail_matching.py"><strong>Baseline</strong></a></td>
-      <td valign="middle">利用 50% 高度截面的排列与三轨间距比例拟合横向仿射映射，通过有序动态规划完成允许跳过实例的配对。</td>
+      <td valign="middle"><strong>单截面几何匹配</strong><br><a href="core_algorithm/matching/rail_matching.py"><strong>Baseline</strong></a></td>
+      <td valign="middle">利用 50% 高度截面的排列与三轨间距比例，<br>拟合横向仿射映射；通过有序动态规划完成允许跳过实例的配对。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>多截面结构分组与局部共识钢轨匹配</strong><br><sub>Multi-Section Layout &amp; Local Consensus Rail Matching</sub><br><a href="core_algorithm/matching/rail_matching_mslc.py"><strong>MSLC</strong></a> · <strong>当前采用</strong></td>
-      <td valign="middle">融合 25%、50%、75% 截面观测、轨束分组与单条配对的路径共识，借助删边裕度降低歧义与过度拒绝。</td>
+      <td valign="middle"><strong>多截面结构分组与<br>局部共识钢轨匹配</strong><br><a href="core_algorithm/matching/rail_matching_mslc.py"><strong>MSLC</strong></a> · <strong>当前采用</strong></td>
+      <td valign="middle">融合 25%、50%、75% 截面观测、轨束分组与单条配对的路径共识，<br>借助删边裕度降低歧义与过度拒绝。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>全局多截面结构对齐</strong><br><sub>Global Multi-Section Structural Alignment</sub><br><a href="core_algorithm/matching/rail_matching_gmsa.py"><strong>GMSA</strong></a></td>
-      <td valign="middle">比较 18 个截面上的跨锚点跨度曲线，利用受约束的动态时间规整处理局部缺失与纵向采样错位。</td>
+      <td valign="middle"><strong>全局多截面结构对齐</strong><br><a href="core_algorithm/matching/rail_matching_gmsa.py"><strong>GMSA</strong></a></td>
+      <td valign="middle">比较 18 个截面上的跨锚点跨度曲线，<br>利用受约束的动态时间规整处理局部缺失与纵向采样错位。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>整数错移对齐</strong><br><sub>Integer-Shift Alignment</sub><br><a href="core_algorithm/matching/rail_matching_isa.py"><strong>ISA</strong></a></td>
-      <td valign="middle">显式枚举整列整数错移，拟合横向映射，通过有序动态规划与替代伙伴裕度判断近等距轨束的配对歧义。</td>
+      <td valign="middle"><strong>整数错移对齐</strong><br><a href="core_algorithm/matching/rail_matching_isa.py"><strong>ISA</strong></a></td>
+      <td valign="middle">显式枚举整列整数错移并拟合横向映射，<br>通过有序动态规划与替代伙伴裕度判断近等距轨束的配对歧义。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>链式图匹配</strong><br><sub>Chain-Graph Matching</sub><br><a href="core_algorithm/matching/rail_matching_cgm.py"><strong>CGM</strong></a></td>
-      <td valign="middle">将钢轨建模为节点、相邻轨距建模为边，结合节点、邻边及整束稳定大间隙证据裁决错移。</td>
+      <td valign="middle"><strong>链式图匹配</strong><br><a href="core_algorithm/matching/rail_matching_cgm.py"><strong>CGM</strong></a></td>
+      <td valign="middle">将钢轨建模为节点、相邻轨距建模为边，<br>结合节点、邻边及整束稳定大间隙证据裁决错移。</td>
     </tr>
   </tbody>
 </table>
 
+</details>
+
 ### 核心实验指标
 
-| MSLC 关系 F1 | MSLC 精确率 | 测试 Mask mAP50–95 | 匹配函数中位耗时 |
-| :---: | :---: | :---: | :---: |
-| **91.37%** | **94.70%** | **69.34%** | **56.30 ms** |
-| 人工掩码<br>33 对图像 | 人工掩码<br>33 对图像 | 三尺度基线<br>28 张测试图 | MSLC · 人工掩码<br>117 个非空图对 |
+<p align="center">
+  <img src="assets/readme-tables/zh-02.svg" alt="核心实验指标 — 表格 2">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">MSLC 关系<br>F1</th>
+      <th align="center">MSLC<br>精确率</th>
+      <th align="center">测试 Mask<br>mAP50–95</th>
+      <th align="center">匹配函数<br>中位耗时</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>91.37%</strong><br><sub>人工掩码 · 33 对图像</sub></td>
+      <td align="center"><strong>94.70%</strong><br><sub>人工掩码 · 33 对图像</sub></td>
+      <td align="center"><strong>69.34%</strong><br><sub>三尺度基线 · 28 张测试图</sub></td>
+      <td align="center"><strong>56.30 ms</strong><br><sub>MSLC · 117 个非空图对</sub></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
 
 ## 项目亮点
+
+<p align="center">
+  <img src="assets/readme-tables/zh-03.svg" alt="项目亮点 — 表格 3">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 | 技术方向 | 核心贡献 |
 | --- | --- |
@@ -67,6 +106,8 @@ Industrial Computer Vision · Instance Segmentation · Geometric Matching
 | 自研跨视角关联 | 设计五种几何匹配方法，利用排列、轨间距、多截面结构及歧义裕度建立可跳过的部分一对一关联。 |
 | 人工真值评价 | 自建[关联标注工具](annotation/rail_match_gt/annotate.py)，支持逐根确认、改配及歧义记录，建立 33 对图像、486 条人工确认关系。 |
 | 完整实验流程 | 统一掩码接口，支持独立分割评价、人工掩码匹配、原图端到端评价及后处理消融。 |
+
+</details>
 
 当前系统采用 **YOLO26m-seg 三尺度基线 + Mask IoU 去重 + MSLC 多截面局部共识匹配**。默认原图单遍推理，支持预测 ROI 二遍推理。共享 ID 仅在当前图对内有效，并非跨时间追踪 ID。
 
@@ -103,11 +144,20 @@ Industrial Computer Vision · Instance Segmentation · Geometric Matching
 
 以 YOLO26m-seg 的 P3/P4/P5 三尺度模型为基线，分别检验几何监督、掩码重叠约束和高分辨率特征的作用。
 
+<p align="center">
+  <img src="assets/readme-tables/zh-04.svg" alt="2. 细长钢轨实例分割 — 表格 4">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 研究方法 | 核心机制 | 实现 |
 | --- | --- | --- |
 | **中心线辅助监督（GAS-Rail）** | 从实例标注提取中心线，构建高斯热力图，在 Mask Proto 上增加轻量辅助头，以中心线 BCE 联合训练；目标权重 0.05，辅助头仅在训练时使用。 | [辅助头与损失](core_algorithm/gas_rail/) · [配置](config/train/gas_rail.yaml) |
 | **Centerline + Dice** | 保留中心线监督，在实例框内增加 soft Dice 项，系数 0.5，以整体区域重叠补充逐像素约束。 | [损失实现](core_algorithm/gas_rail/criterion.py) · [实验配置](config/experiments/gas_center_dice.yaml) |
 | **P2 四尺度模型** | 新增 stride 4 高分辨率分支，融合上采样 P3 与浅层 P2 特征；Mask Proto 分辨率由输入的 1/4 提升至 1/2，新分支从 P3 权重热启动。 | [模型配置](config/model/yolo26m-seg-p2.yaml) · [权重迁移](data_preprocess/transfer_yolo26m_seg_p2.py) |
+
+</details>
 
 当前中心线实验关闭方向、平滑和宽度监督；中心线权重采用预热策略。另以 SAM3 文本提示 `steel rail` 作为分割对照：[预测配置](config/predict/sam3_predict.yaml) · [实验模块](experiments/sam3_seg/)。
 
@@ -117,12 +167,21 @@ Industrial Computer Vision · Instance Segmentation · Geometric Matching
 
 MSLC 是当前 Demo 采用的自研匹配算法。它使用多个截面的几何证据，缓解单截面候选映射竞争及整条路径严格共识导致的过度拒绝问题。
 
+<p align="center">
+  <img src="assets/readme-tables/zh-05.svg" alt="3. MSLC：多截面结构分组与局部共识钢轨匹配 — 表格 5">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 阶段 | 核心计算 |
 | --- | --- |
 | 多截面测量 | 在 25%、50%、75% 高度提取两侧钢轨的横向几何位置及间距信息。 |
 | 候选对齐 | 各截面分别构建候选映射与允许跳过实例的有序对齐路径。 |
 | 结构与局部共识 | 统计单条关联的截面支持率，融合稳定大间距布局、局部间距与中心线趋势。 |
 | 最终匹配 | 通过有序动态规划及删边裕度筛选部分一对一关系，保留未匹配或歧义记录。 |
+
+</details>
 
 [MSLC 算法实现](core_algorithm/matching/rail_matching_mslc.py)
 
@@ -166,6 +225,13 @@ MSLC 是当前 Demo 采用的自研匹配算法。它使用多个截面的几何
 
 **33 对图像（21 对验证、12 对测试） · 486 条人工确认关系 · 人工掩码输入**
 
+<p align="center">
+  <img src="assets/readme-tables/zh-06.svg" alt="1. 跨相机匹配 — 表格 6">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 算法 | F1 | Precision | Recall | 误配率 | 整对正确 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Baseline**<br><sub>单截面基线</sub> | 66.58% | 87.58% | 53.70% | 12.42% | 1/33 |
@@ -174,7 +240,16 @@ MSLC 是当前 Demo 采用的自研匹配算法。它使用多个截面的几何
 | **ISA**<br><sub>整数错移对齐</sub> | 68.18% | 81.43% | 58.64% | 18.57% | 2/33 |
 | **CGM**<br><sub>链式图匹配</sub> | 74.91% | 84.50% | 67.28% | 15.50% | 2/33 |
 
+</details>
+
 整对正确要求预测关系集合与人工真值完全一致。MSLC 输出 453 条关系，其中 429 条正确，57 条真值关系未找回。
+
+<p align="center">
+  <img src="assets/readme-tables/zh-07.svg" alt="1. 跨相机匹配 — 表格 7">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 | 相对单截面基线的提升 | 数值 |
 | :--- | :---: |
@@ -182,11 +257,20 @@ MSLC 是当前 Demo 采用的自研匹配算法。它使用多个截面的几何
 | Recall | **+34.57 pp** |
 | Precision | **+7.12 pp** |
 
+</details>
+
 MSLC 在本组评价中的精确率、召回率和 F1 均为五种方法中最高，因此作为当前系统匹配算法。
 
 ### 2. 实例分割
 
 **验证集：57 张图、957 个标注实例 · 测试集：28 张图、376 个标注实例**
+
+<p align="center">
+  <img src="assets/readme-tables/zh-08.svg" alt="2. 实例分割 — 表格 8">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 <table>
   <thead>
@@ -202,6 +286,8 @@ MSLC 在本组评价中的精确率、召回率和 F1 均为五种方法中最�
   </tbody>
 </table>
 
+</details>
+
 表中为 Mask mAP，最优值按列加粗。四个 YOLO26m-seg 方案使用内容裁剪图、1280 输入尺寸与随机种子 42；P2 的 batch 为 1，其余为 4。独立评估采用 0.25 候选置信度及 0.65 掩码 IoU 去重门限。SAM3 使用填灰图和预训练权重，固定文本提示 `steel rail`。
 
 中心线与 Dice 组合的验证集 mAP50–95 提高 1.51 个百分点，三尺度基线取得最高测试集 mAP50–95。结合下游关联对漏检的敏感性，系统选用三尺度基线。
@@ -210,6 +296,13 @@ MSLC 在本组评价中的精确率、召回率和 F1 均为五种方法中最�
 
 验证集诊断使用框 NMS 后、掩码去重前的预测，检查钢轨断裂和漏检。
 
+<p align="center">
+  <img src="assets/readme-tables/zh-09.svg" alt="3. 掩码形态诊断与去重消融 — 表格 9">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | YOLO26m-seg 方案 | 断裂数 | 漏检数 |
 | :--- | :---: | :---: |
 | 三尺度基线 | 40 | **40** |
@@ -217,14 +310,25 @@ MSLC 在本组评价中的精确率、召回率和 F1 均为五种方法中最�
 | 三尺度 + 中心线与 Dice | **17** | 61 |
 | P2 四尺度 | 41 | 55 |
 
+</details>
+
 中心线与 Dice 组合将断裂数由 40 降至 17（减少 **57.50%**），体现形态连续性改善；同时漏检增加，说明连续性与召回之间存在取舍。
 
 掩码去重按置信度排序，以框 IoU 预筛并在框、掩码 IoU 均超过 0.65 时抑制低分候选。
+
+<p align="center">
+  <img src="assets/readme-tables/zh-10.svg" alt="3. 掩码形态诊断与去重消融 — 表格 10">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
 
 | 验证集固定预测消融 | 去重前 | IoU 0.65 去重后 |
 | :--- | :---: | :---: |
 | 误检数 | 275 | **120** |
 | 正确检出数 | 860 | **860** |
+
+</details>
 
 误检减少 **56.36%**，正确检出数保持不变。测试集误检由 96 降至 33，正确检出减少 1 个。
 
@@ -232,11 +336,20 @@ MSLC 在本组评价中的精确率、召回率和 F1 均为五种方法中最�
 
 **117 个非空图对 · 人工掩码批量评价 · 匹配函数耗时中位数**
 
+<p align="center">
+  <img src="assets/readme-tables/zh-11.svg" alt="4. 匹配计算效率 — 表格 11">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 算法 | 中位耗时 |
 | :--- | :---: |
 | **MSLC** · 多截面局部共识 | **56.30 ms** |
 | GMSA · 全局多截面对齐 | 388.26 ms |
 | ISA · 整数错移对齐 | 91.52 ms |
+
+</details>
 
 ISA 相较 GMSA 的中位耗时之比约为 4.24×，通过避免跨度曲线 DTW 降低计算开销。
 
@@ -246,12 +359,21 @@ ISA 相较 GMSA 的中位耗时之比约为 4.24×，通过避免跨度曲线 DT
 
 两种推理方式均使用 YOLO26m-seg 三尺度基线、MSLC 与掩码去重。关系正确要求预测关系的南北掩码均与同一条真值关系的对应掩码达到指定 IoU，并进行一对一关系计分。
 
+<p align="center">
+  <img src="assets/readme-tables/zh-12.svg" alt="5. 从原图到匹配关系 — 表格 12">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 推理方式 | 双侧 IoU | F1 | Precision | Recall | 正确关系数 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | 原图单遍 | 0.50 | 44.05% | **65.32%** | 33.24% | 113 |
 | 预测 ROI 二遍 | 0.50 | **47.10%** | 61.32% | **38.24%** | **130** |
 | 原图单遍 | 0.75 | 30.02% | 44.51% | 22.65% | 77 |
 | 预测 ROI 二遍 | 0.75 | **38.77%** | **50.47%** | **31.47%** | **107** |
+
+</details>
 
 IoU 0.50 下，二遍推理多找回 17 条正确关系，F1 提高 3.05 个百分点，精确率下降 4.00 个百分点；每图对中位耗时从 0.88 s 增至 1.55 s。同一批 21 对验证图使用人工掩码时，MSLC 的关系 F1 为 90.72%。
 
@@ -267,6 +389,13 @@ IoU 0.50 下，二遍推理多找回 17 条正确关系，F1 提高 3.05 个百�
 
 ## 工程特性
 
+<p align="center">
+  <img src="assets/readme-tables/zh-13.svg" alt="工程特性 — 表格 13">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 模块 | 已实现能力 |
 | --- | --- |
 | 数据处理 | 时间配对、采集组划分、LabelMe 转换、ROI 裁剪 |
@@ -275,6 +404,8 @@ IoU 0.50 下，二遍推理多找回 17 条正确关系，F1 提高 3.05 个百�
 | 实验评价 | 掩码评价、关系级评价、算法对比、实验产物归档 |
 | 统一入口 | CLI、交互菜单、Windows BAT |
 | 测试 | 12 个测试文件，覆盖数据处理、分割后处理、匹配和评价等模块 |
+
+</details>
 
 ## 快速开始
 
@@ -340,11 +471,20 @@ environment.yml      环境依赖清单
 
 本仓库公开项目源码、配置与精选结果图。**原始数据及其标注、跨相机匹配真值、模型权重、完整实验产物和独立管理的第三方源码不随仓库分发。** 因此历史实验结果无法仅凭公开仓库完整复现；使用自己的数据和相应依赖可运行相关流程。
 
+<p align="center">
+  <img src="assets/readme-tables/zh-14.svg" alt="实验复现与数据说明 — 表格 14">
+</p>
+
+<details>
+<summary>查看原始表格（可复制）</summary>
+
 | 文档 | 内容 |
 | --- | --- |
 | [实验复现指南](docs/reproduction.md) | 环境配置、第三方版本、数据准备、分割训练、匹配评价与 Demo |
 | [配置说明](config/README.md) | 配置目录及主要用途 |
 | [成果展示](showcase/README.md) | 原始精选结果图及图例 |
+
+</details>
 
 ## License
 

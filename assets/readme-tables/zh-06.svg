@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="408" viewBox="0 0 540 408" role="img" aria-labelledby="t d">
+<title id="t">1. 跨相机匹配</title>
+<desc id="d">算法; F1; Precision; Recall; 误配率; 整对正确. Baseline
+
+单截面基线; 66.58%; 87.58%; 53.70%; 12.42%; 1/33. MSLC
+
+多截面局部共识; 91.37%; 94.70%; 88.27%; 5.30%; 12/33. GMSA
+
+全局多截面对齐; 79.76%; 93.87%; 69.34%; 6.13%; 5/33. ISA
+
+整数错移对齐; 68.18%; 81.43%; 58.64%; 18.57%; 2/33. CGM
+
+链式图匹配; 74.91%; 84.50%; 67.28%; 15.50%; 2/33</desc>
+<line x1="0" y1="5" x2="540" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="540" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">算法</text>
+<text x="163.8" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">F1</text>
+<text x="249.2" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Precision</text>
+<text x="334.7" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Recall</text>
+<text x="416.8" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">误配率</text>
+<text x="498.9" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">整对正确</text>
+<line x1="0" y1="42" x2="540" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Baseline</text>
+<text x="12.0" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">单截面基线</text>
+<text x="163.8" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">66.58%</text>
+<text x="249.2" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">87.58%</text>
+<text x="334.7" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">53.70%</text>
+<text x="416.8" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">12.42%</text>
+<text x="498.9" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">1/33</text>
+<line x1="0" y1="114" x2="540" y2="114" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="134.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">MSLC</text>
+<text x="12.0" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">多截面局部共识</text>
+<text x="163.8" y="152.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">91.37%</text>
+<text x="249.2" y="152.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">94.70%</text>
+<text x="334.7" y="152.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">88.27%</text>
+<text x="416.8" y="152.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">5.30%</text>
+<text x="498.9" y="152.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">12/33</text>
+<line x1="0" y1="186" x2="540" y2="186" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="206.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">GMSA</text>
+<text x="12.0" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">全局多截面对齐</text>
+<text x="163.8" y="224.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">79.76%</text>
+<text x="249.2" y="224.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">93.87%</text>
+<text x="334.7" y="224.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">69.34%</text>
+<text x="416.8" y="224.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">6.13%</text>
+<text x="498.9" y="224.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">5/33</text>
+<line x1="0" y1="258" x2="540" y2="258" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">ISA</text>
+<text x="12.0" y="296.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="314.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">整数错移对齐</text>
+<text x="163.8" y="296.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">68.18%</text>
+<text x="249.2" y="296.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">81.43%</text>
+<text x="334.7" y="296.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">58.64%</text>
+<text x="416.8" y="296.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">18.57%</text>
+<text x="498.9" y="296.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">2/33</text>
+<line x1="0" y1="330" x2="540" y2="330" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="350.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">CGM</text>
+<text x="12.0" y="368.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="386.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">链式图匹配</text>
+<text x="163.8" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">74.91%</text>
+<text x="249.2" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">84.50%</text>
+<text x="334.7" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">67.28%</text>
+<text x="416.8" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">15.50%</text>
+<text x="498.9" y="368.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">2/33</text>
+<line x1="0" y1="402" x2="540" y2="402" stroke="#555b61" stroke-width="1.25"/>
+</svg>

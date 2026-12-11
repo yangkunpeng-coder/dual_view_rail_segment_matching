@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="655" height="300" viewBox="0 0 655 300" role="img" aria-labelledby="t d">
+<title id="t">2. 细长钢轨实例分割</title>
+<desc id="d">研究方法; 核心机制; 实现. 中心线辅助监督（GAS-Rail）; 从实例标注提取中心线，构建高斯热力图，在 Mask Proto 上增加轻量辅助头，以中心线 BCE 联合训练；目标权重 0.05，辅助头仅在训练时使用。; 辅助头与损失 · 配置. Centerline + Dice; 保留中心线监督，在实例框内增加 soft Dice 项，系数 0.5，以整体区域重叠补充逐像素约束。; 损失实现 · 实验配置. P2 四尺度模型; 新增 stride 4 高分辨率分支，融合上采样 P3 与浅层 P2 特征；Mask Proto 分辨率由输入的 1/4 提升至 1/2，新分支从 P3 权重热启动。; 模型配置 · 权重迁移</desc>
+<line x1="0" y1="5" x2="654.7550000000001" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="654.7550000000001" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">研究方法</text>
+<text x="214.7" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">核心机制</text>
+<text x="514.7" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">实现</text>
+<line x1="0" y1="42" x2="654.7550000000001" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="89.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">中心线辅助监督（GAS-Rail）</text>
+<text x="214.7" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">从实例标注提取中心线，构建高斯热力图，在</text>
+<text x="214.7" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Mask Proto 上增加轻量辅助头，以中心线</text>
+<text x="214.7" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">BCE 联合训练；目标权重 0.05，辅助头仅在训</text>
+<text x="214.7" y="116.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">练时使用。</text>
+<text x="514.7" y="89.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">辅助头与损失 · 配置</text>
+<line x1="0" y1="132" x2="654.7550000000001" y2="132" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Centerline + Dice</text>
+<text x="214.7" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">保留中心线监督，在实例框内增加 soft Dice</text>
+<text x="214.7" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">项，系数 0.5，以整体区域重叠补充逐像素约</text>
+<text x="214.7" y="188.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">束。</text>
+<text x="514.7" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">损失实现 · 实验配置</text>
+<line x1="0" y1="204" x2="654.7550000000001" y2="204" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="251.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">P2 四尺度模型</text>
+<text x="214.7" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">新增 stride 4 高分辨率分支，融合上采样 P3</text>
+<text x="214.7" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">与浅层 P2 特征；Mask Proto 分辨率由输入</text>
+<text x="214.7" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">的 1/4 提升至 1/2，新分支从 P3 权重热启动</text>
+<text x="214.7" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">。</text>
+<text x="514.7" y="251.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">模型配置 · 权重迁移</text>
+<line x1="0" y1="294" x2="654.7550000000001" y2="294" stroke="#555b61" stroke-width="1.25"/>
+</svg>
