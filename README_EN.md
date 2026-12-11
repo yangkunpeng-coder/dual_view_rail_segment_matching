@@ -23,6 +23,13 @@ This project addresses individual rail localization and separation in industrial
 
 All five geometric association methods accept instance masks from both cameras and produce ordered, partial one-to-one associations, allowing instances to remain unmatched. Select an abbreviation to inspect its implementation.
 
+<p align="center">
+  <img src="assets/readme-tables/en-01.svg" alt="Algorithm Overview — table 1">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 <table align="center">
   <thead><tr><th align="left">Algorithm</th><th align="left">Core mechanism</th></tr></thead>
   <tbody>
@@ -49,7 +56,16 @@ All five geometric association methods accept instance masks from both cameras a
   </tbody>
 </table>
 
+</details>
+
 ### Key Experimental Metrics
+
+<p align="center">
+  <img src="assets/readme-tables/en-02.svg" alt="Key Experimental Metrics — table 2">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 <table align="center">
   <thead>
@@ -70,7 +86,16 @@ All five geometric association methods accept instance masks from both cameras a
   </tbody>
 </table>
 
+</details>
+
 ## Project Highlights
+
+<p align="center">
+  <img src="assets/readme-tables/en-03.svg" alt="Project Highlights — table 3">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 | Area | Contribution |
 | --- | --- |
@@ -79,6 +104,8 @@ All five geometric association methods accept instance masks from both cameras a
 | In-house cross-view association | Five geometric methods using ordering, spacing, multi-section structure and ambiguity margins for partial one-to-one matching. |
 | Manual ground truth | An [association annotation tool](annotation/rail_match_gt/annotate.py) supports per-rail confirmation, reassignment and ambiguity recording. The evaluation contains 486 manually confirmed relations across 33 pairs. |
 | Experimental pipeline | Common mask interface for independent segmentation, manual-mask matching, end-to-end evaluation and postprocessing ablations. |
+
+</details>
 
 The current system uses **YOLO26m-seg three-scale baseline + Mask IoU deduplication + MSLC**. Original-image single-pass inference is the default; predicted-ROI two-pass inference is supported. Shared IDs are valid within each image pair, not across time.
 
@@ -115,11 +142,20 @@ Source: [Temporal pairing](data_preprocess/match_pair_image.py) · [Dataset expo
 
 Use YOLO26m-seg P3/P4/P5 as the baseline to explore geometric supervision, mask overlap constraints and high-resolution features.
 
+<p align="center">
+  <img src="assets/readme-tables/en-04.svg" alt="2. Instance Segmentation for Elongated Rails — table 4">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Method | Mechanism | Implementation |
 | --- | --- | --- |
 | **Centerline supervision (GAS-Rail)** | Extract centerlines, generate Gaussian heatmaps, and train a lightweight Mask Proto auxiliary head with centerline BCE. Target weight 0.05; training-only head. | [Head and loss](core_algorithm/gas_rail/) · [Config](config/train/gas_rail.yaml) |
 | **Centerline + Dice** | Add a soft Dice term inside each instance box, coefficient 0.5, to complement pixel-wise supervision. | [Loss](core_algorithm/gas_rail/criterion.py) · [Config](config/experiments/gas_center_dice.yaml) |
 | **P2 four-scale model** | Fuse upsampled P3 and shallow P2 at stride 4; increase Mask Proto resolution from 1/4 to 1/2 of input resolution and warm-start the new branch with P3 weights. | [Model config](config/model/yolo26m-seg-p2.yaml) · [Weight transfer](data_preprocess/transfer_yolo26m_seg_p2.py) |
+
+</details>
 
 Current centerline experiments disable orientation, smoothness and width supervision and use centerline-weight warmup. SAM3 with the fixed prompt `steel rail` is a comparison: [Prediction config](config/predict/sam3_predict.yaml) · [Experiment](experiments/sam3_seg/).
 
@@ -127,12 +163,21 @@ Current centerline experiments disable orientation, smoothness and width supervi
 
 MSLC is the current demo's matching algorithm. Multiple sections and pair-level evidence mitigate excessive rejection caused by competing single-section mappings and strict whole-path consensus.
 
+<p align="center">
+  <img src="assets/readme-tables/en-05.svg" alt="3. MSLC: Multi-Section Layout &amp; Local Consensus Rail Matching — table 5">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Stage | Core Computation |
 | --- | --- |
 | Multi-section measurement | Extract lateral rail positions and spacing at 25%, 50% and 75% heights. |
 | Candidate alignment | Generate candidate mappings and ordered paths with instance skipping at each section. |
 | Layout and local consensus | Measure section support for each association; integrate stable large gaps, local spacing and centerline trends. |
 | Final matching | Apply ordered dynamic programming and edge-removal margins; retain unmatched or ambiguous records. |
+
+</details>
 
 [MSLC implementation](core_algorithm/matching/rail_matching_mslc.py)
 
@@ -152,6 +197,13 @@ MSLC is the current demo's matching algorithm. Multiple sections and pair-level 
 
 **33 pairs (21 validation, 12 test) · 486 manually confirmed relations · Manual masks**
 
+<p align="center">
+  <img src="assets/readme-tables/en-06.svg" alt="1. Cross-Camera Matching — table 6">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Algorithm | F1 | Precision | Recall | Mismatch Rate | Exact Pairs |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Baseline**<br><sub>Single-section</sub> | 66.58% | 87.58% | 53.70% | 12.42% | 1/33 |
@@ -160,7 +212,16 @@ MSLC is the current demo's matching algorithm. Multiple sections and pair-level 
 | **ISA**<br><sub>Integer-shift alignment</sub> | 68.18% | 81.43% | 58.64% | 18.57% | 2/33 |
 | **CGM**<br><sub>Chain-graph matching</sub> | 74.91% | 84.50% | 67.28% | 15.50% | 2/33 |
 
+</details>
+
 Exact pairs require predicted relation sets to equal ground truth. MSLC outputs 453 relations, with 429 correct and 57 ground-truth relations missed.
+
+<p align="center">
+  <img src="assets/readme-tables/en-07.svg" alt="1. Cross-Camera Matching — table 7">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 | Improvement over baseline | Value |
 | :--- | :---: |
@@ -168,11 +229,20 @@ Exact pairs require predicted relation sets to equal ground truth. MSLC outputs 
 | Recall | **+34.57 pp** |
 | Precision | **+7.12 pp** |
 
+</details>
+
 MSLC achieves the highest precision, recall and F1 in this evaluation.
 
 ### 2. Instance Segmentation
 
 **Validation: 57 images, 957 instances · Test: 28 images, 376 instances**
+
+<p align="center">
+  <img src="assets/readme-tables/en-08.svg" alt="2. Instance Segmentation — table 8">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 <table>
   <thead>
@@ -188,6 +258,8 @@ MSLC achieves the highest precision, recall and F1 in this evaluation.
   </tbody>
 </table>
 
+</details>
+
 Values are Mask mAP, with best results bolded by column. Four YOLO variants use content-cropped images, input size 1280 and seed 42. P2 uses batch size 1; the other YOLO variants use 4. Independent evaluation uses confidence 0.25 and mask deduplication threshold 0.65. SAM3 uses gray-filled images, pretrained weights and the fixed prompt `steel rail`.
 
 Centerline + Dice improves validation mAP50–95 by 1.51 percentage points; the three-scale baseline achieves the highest test mAP50–95 and is retained given the downstream sensitivity to missed instances.
@@ -196,6 +268,13 @@ Centerline + Dice improves validation mAP50–95 by 1.51 percentage points; the 
 
 Validation diagnostics count fragmented masks and missed detections after box NMS and before mask deduplication.
 
+<p align="center">
+  <img src="assets/readme-tables/en-09.svg" alt="3. Mask Morphology Diagnostics and Deduplication Ablation — table 9">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | YOLO26m-seg variant | Fragmentations | Missed Detections |
 | :--- | :---: | :---: |
 | Three-scale baseline | 40 | **40** |
@@ -203,14 +282,25 @@ Validation diagnostics count fragmented masks and missed detections after box NM
 | Three-scale + centerline and Dice | **17** | 61 |
 | P2 four-scale | 41 | 55 |
 
+</details>
+
 Centerline + Dice reduces fragmentations from 40 to 17 (**57.50%**), while missed detections increase, illustrating a continuity–recall trade-off.
 
 Deduplication sorts by confidence, prefilters by box IoU and suppresses lower-scoring candidates when both box and mask IoU exceed 0.65.
+
+<p align="center">
+  <img src="assets/readme-tables/en-10.svg" alt="3. Mask Morphology Diagnostics and Deduplication Ablation — table 10">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
 
 | Fixed-prediction validation ablation | Before | After IoU 0.65 Deduplication |
 | :--- | :---: | :---: |
 | False detections | 275 | **120** |
 | Correct detections | 860 | **860** |
+
+</details>
 
 False detections decrease by **56.36%** without reducing correct detections on validation. On test, false detections decrease from 96 to 33, with one fewer correct detection.
 
@@ -218,11 +308,20 @@ False detections decrease by **56.36%** without reducing correct detections on v
 
 **117 non-empty image pairs · Manual masks · Median matching-function runtime**
 
+<p align="center">
+  <img src="assets/readme-tables/en-11.svg" alt="4. Matching Efficiency — table 11">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Algorithm | Median Runtime |
 | :--- | :---: |
 | **MSLC** · Multi-section local consensus | **56.30 ms** |
 | GMSA · Global multi-section alignment | 388.26 ms |
 | ISA · Integer-shift alignment | 91.52 ms |
+
+</details>
 
 GMSA's median runtime is approximately 4.24× ISA's. ISA avoids span-curve DTW.
 
@@ -232,12 +331,21 @@ GMSA's median runtime is approximately 4.24× ISA's. ISA avoids span-curve DTW.
 
 Both variants use the three-scale baseline, MSLC and deduplication. Correct relations require both masks to meet the specified IoU against corresponding masks of the same ground-truth relation, with one-to-one scoring.
 
+<p align="center">
+  <img src="assets/readme-tables/en-12.svg" alt="5. From Original Images to Relations — table 12">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Inference | Bilateral IoU | F1 | Precision | Recall | Correct Relations |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Original image, single pass | 0.50 | 44.05% | **65.32%** | 33.24% | 113 |
 | Predicted ROI, two passes | 0.50 | **47.10%** | 61.32% | **38.24%** | **130** |
 | Original image, single pass | 0.75 | 30.02% | 44.51% | 22.65% | 77 |
 | Predicted ROI, two passes | 0.75 | **38.77%** | **50.47%** | **31.47%** | **107** |
+
+</details>
 
 At IoU 0.50, two passes recover 17 additional correct relations, improving F1 by 3.05 percentage points while reducing precision by 4.00 percentage points. Median per-pair time increases from 0.88 s to 1.55 s. Manual-mask MSLC F1 on the same 21 validation pairs is 90.72%.
 
@@ -253,6 +361,13 @@ These errors inform centerline supervision, deduplication and valid-work-region 
 
 ## Engineering Features
 
+<p align="center">
+  <img src="assets/readme-tables/en-13.svg" alt="Engineering Features — table 13">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Module | Capabilities |
 | --- | --- |
 | Data processing | Temporal pairing, acquisition-group splitting, LabelMe conversion and ROI cropping |
@@ -261,6 +376,8 @@ These errors inform centerline supervision, deduplication and valid-work-region 
 | Evaluation | Mask and relation evaluation, comparisons and artifact archiving |
 | Entry point | CLI, interactive menu and Windows BAT |
 | Tests | 12 test files covering data processing, postprocessing, matching and evaluation |
+
+</details>
 
 ## Quick Start
 
@@ -324,11 +441,20 @@ environment.yml      Environment dependencies
 
 The repository publishes source code, configurations and selected result images. **Original data and annotations, cross-camera ground truth, model weights, full experiment artifacts and independently managed third-party sources are not distributed.** The historical numerical results cannot be fully reproduced from the public repository alone. The workflows can be run with your own data and corresponding dependencies.
 
+<p align="center">
+  <img src="assets/readme-tables/en-14.svg" alt="Reproduction and Data Availability — table 14">
+</p>
+
+<details>
+<summary>View source table (copyable)</summary>
+
 | Document | Contents |
 | --- | --- |
 | [Reproduction Guide](docs/reproduction.md) | Environment, third-party versions, data preparation, training, evaluation and demo |
 | [Configuration Guide](config/README.md) | Configuration folders and responsibilities |
 | [Showcase Guide](showcase/README.md) | Selected results and legends |
+
+</details>
 
 ## License
 

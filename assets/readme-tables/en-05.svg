@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="686" height="264" viewBox="0 0 686 264" role="img" aria-labelledby="t d">
+<title id="t">3. MSLC: Multi-Section Layout &amp; Local Consensus Rail Matching</title>
+<desc id="d">Stage; Core Computation. Multi-section measurement; Extract lateral rail positions and spacing at 25%, 50% and 75% heights.. Candidate alignment; Generate candidate mappings and ordered paths with instance skipping at each section.. Layout and local consensus; Measure section support for each association; integrate stable large gaps, local spacing and centerline trends.. Final matching; Apply ordered dynamic programming and edge-removal margins; retain unmatched or ambiguous records.</desc>
+<line x1="0" y1="5" x2="685.5250000000001" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="685.5250000000001" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Stage</text>
+<text x="217.5" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Core Computation</text>
+<line x1="0" y1="42" x2="685.5250000000001" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="71.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Multi-section measurement</text>
+<text x="217.5" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Extract lateral rail positions and spacing at 25%, 50% and 75%</text>
+<text x="217.5" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">heights.</text>
+<line x1="0" y1="96" x2="685.5250000000001" y2="96" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="125.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Candidate alignment</text>
+<text x="217.5" y="116.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Generate candidate mappings and ordered paths with instance</text>
+<text x="217.5" y="134.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">skipping at each section.</text>
+<line x1="0" y1="150" x2="685.5250000000001" y2="150" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="179.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Layout and local consensus</text>
+<text x="217.5" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Measure section support for each association; integrate stable</text>
+<text x="217.5" y="188.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">large gaps, local spacing and centerline trends.</text>
+<line x1="0" y1="204" x2="685.5250000000001" y2="204" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="233.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Final matching</text>
+<text x="217.5" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Apply ordered dynamic programming and edge-removal margins; retain</text>
+<text x="217.5" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">unmatched or ambiguous records.</text>
+<line x1="0" y1="258" x2="685.5250000000001" y2="258" stroke="#555b61" stroke-width="1.25"/>
+</svg>

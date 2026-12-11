@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="633" height="480" viewBox="0 0 633 480" role="img" aria-labelledby="t d">
+<title id="t">1. Cross-Camera Matching</title>
+<desc id="d">Algorithm; F1; Precision; Recall; Mismatch Rate; Exact Pairs. Baseline
+
+Single-section; 66.58%; 87.58%; 53.70%; 12.42%; 1/33. MSLC
+
+Multi-section local consensus; 91.37%; 94.70%; 88.27%; 5.30%; 12/33. GMSA
+
+Global multi-section alignment; 79.76%; 93.87%; 69.34%; 6.13%; 5/33. ISA
+
+Integer-shift alignment; 68.18%; 81.43%; 58.64%; 18.57%; 2/33. CGM
+
+Chain-graph matching; 74.91%; 84.50%; 67.28%; 15.50%; 2/33</desc>
+<line x1="0" y1="5" x2="633.0400000000001" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="633.0400000000001" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Algorithm</text>
+<text x="196.0" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">F1</text>
+<text x="281.3" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Precision</text>
+<text x="366.6" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Recall</text>
+<text x="468.6" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Mismatch Rate</text>
+<text x="581.3" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Exact Pairs</text>
+<line x1="0" y1="42" x2="633.0400000000001" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Baseline</text>
+<text x="12.0" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Single-section</text>
+<text x="196.0" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">66.58%</text>
+<text x="281.3" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">87.58%</text>
+<text x="366.6" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">53.70%</text>
+<text x="468.6" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">12.42%</text>
+<text x="581.3" y="80.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">1/33</text>
+<line x1="0" y1="114" x2="633.0400000000001" y2="114" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="134.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">MSLC</text>
+<text x="12.0" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Multi-section local</text>
+<text x="12.0" y="188.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">consensus</text>
+<text x="196.0" y="161.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">91.37%</text>
+<text x="281.3" y="161.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">94.70%</text>
+<text x="366.6" y="161.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">88.27%</text>
+<text x="468.6" y="161.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">5.30%</text>
+<text x="581.3" y="161.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">12/33</text>
+<line x1="0" y1="204" x2="633.0400000000001" y2="204" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">GMSA</text>
+<text x="12.0" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Global multi-section</text>
+<text x="12.0" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">alignment</text>
+<text x="196.0" y="251.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">79.76%</text>
+<text x="281.3" y="251.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">93.87%</text>
+<text x="366.6" y="251.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">69.34%</text>
+<text x="468.6" y="251.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">6.13%</text>
+<text x="581.3" y="251.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">5/33</text>
+<line x1="0" y1="294" x2="633.0400000000001" y2="294" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="314.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">ISA</text>
+<text x="12.0" y="332.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="350.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Integer-shift</text>
+<text x="12.0" y="368.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">alignment</text>
+<text x="196.0" y="341.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">68.18%</text>
+<text x="281.3" y="341.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">81.43%</text>
+<text x="366.6" y="341.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">58.64%</text>
+<text x="468.6" y="341.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">18.57%</text>
+<text x="581.3" y="341.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">2/33</text>
+<line x1="0" y1="384" x2="633.0400000000001" y2="384" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="404.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">CGM</text>
+<text x="12.0" y="422.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f"></text>
+<text x="12.0" y="440.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Chain-graph</text>
+<text x="12.0" y="458.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">matching</text>
+<text x="196.0" y="431.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">74.91%</text>
+<text x="281.3" y="431.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">84.50%</text>
+<text x="366.6" y="431.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">67.28%</text>
+<text x="468.6" y="431.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">15.50%</text>
+<text x="581.3" y="431.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">2/33</text>
+<line x1="0" y1="474" x2="633.0400000000001" y2="474" stroke="#555b61" stroke-width="1.25"/>
+</svg>

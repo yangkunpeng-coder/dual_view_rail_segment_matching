@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="318" viewBox="0 0 780 318" role="img" aria-labelledby="t d">
+<title id="t">2. Instance Segmentation for Elongated Rails</title>
+<desc id="d">Method; Mechanism; Implementation. Centerline supervision (GAS-Rail); Extract centerlines, generate Gaussian heatmaps, and train a lightweight Mask Proto auxiliary head with centerline BCE. Target weight 0.05; training-only head.; Head and loss · Config. Centerline + Dice; Add a soft Dice term inside each instance box, coefficient 0.5, to complement pixel-wise supervision.; Loss · Config. P2 four-scale model; Fuse upsampled P3 and shallow P2 at stride 4; increase Mask Proto resolution from 1/4 to 1/2 of input resolution and warm-start the new branch with P3 weights.; Model config · Weight transfer</desc>
+<line x1="0" y1="5" x2="780" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="780" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Method</text>
+<text x="258.8" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Mechanism</text>
+<text x="557.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Implementation</text>
+<line x1="0" y1="42" x2="780" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="89.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Centerline supervision (GAS-Rail)</text>
+<text x="258.8" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Extract centerlines, generate Gaussian</text>
+<text x="258.8" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">heatmaps, and train a lightweight Mask</text>
+<text x="258.8" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Proto auxiliary head with centerline BCE.</text>
+<text x="258.8" y="116.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Target weight 0.05; training-only head.</text>
+<text x="557.0" y="89.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Head and loss · Config</text>
+<line x1="0" y1="132" x2="780" y2="132" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Centerline + Dice</text>
+<text x="258.8" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Add a soft Dice term inside each instance</text>
+<text x="258.8" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">box, coefficient 0.5, to complement</text>
+<text x="258.8" y="188.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">pixel-wise supervision.</text>
+<text x="557.0" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Loss · Config</text>
+<line x1="0" y1="204" x2="780" y2="204" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">P2 four-scale model</text>
+<text x="258.8" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Fuse upsampled P3 and shallow P2 at</text>
+<text x="258.8" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">stride 4; increase Mask Proto resolution</text>
+<text x="258.8" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">from 1/4 to 1/2 of input resolution and</text>
+<text x="258.8" y="278.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">warm-start the new branch with P3</text>
+<text x="258.8" y="296.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">weights.</text>
+<text x="557.0" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Model config · Weight transfer</text>
+<line x1="0" y1="312" x2="780" y2="312" stroke="#555b61" stroke-width="1.25"/>
+</svg>

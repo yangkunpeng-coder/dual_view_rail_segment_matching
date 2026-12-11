@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="276" viewBox="0 0 540 276" role="img" aria-labelledby="t d">
+<title id="t">工程特性</title>
+<desc id="d">模块; 已实现能力. 数据处理; 时间配对、采集组划分、LabelMe 转换、ROI 裁剪. 模型训练; 配置驱动训练、权重迁移、TensorBoard、独立验证与测试. 匹配与标注; 五种算法、几何诊断、人工配对真值标注及导出. 实验评价; 掩码评价、关系级评价、算法对比、实验产物归档. 统一入口; CLI、交互菜单、Windows BAT. 测试; 12 个测试文件，覆盖数据处理、分割后处理、匹配和评价等模块</desc>
+<line x1="0" y1="5" x2="540" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="540" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">模块</text>
+<text x="113.7" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">已实现能力</text>
+<line x1="0" y1="42" x2="540" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">数据处理</text>
+<text x="113.7" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">时间配对、采集组划分、LabelMe 转换、ROI 裁剪</text>
+<line x1="0" y1="80" x2="540" y2="80" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">模型训练</text>
+<text x="113.7" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">配置驱动训练、权重迁移、TensorBoard、独立验证与测试</text>
+<line x1="0" y1="118" x2="540" y2="118" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="139.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">匹配与标注</text>
+<text x="113.7" y="139.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">五种算法、几何诊断、人工配对真值标注及导出</text>
+<line x1="0" y1="156" x2="540" y2="156" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="177.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">实验评价</text>
+<text x="113.7" y="177.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">掩码评价、关系级评价、算法对比、实验产物归档</text>
+<line x1="0" y1="194" x2="540" y2="194" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="215.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">统一入口</text>
+<text x="113.7" y="215.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">CLI、交互菜单、Windows BAT</text>
+<line x1="0" y1="232" x2="540" y2="232" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="253.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">测试</text>
+<text x="113.7" y="253.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">12 个测试文件，覆盖数据处理、分割后处理、匹配和评价等模块</text>
+<line x1="0" y1="270" x2="540" y2="270" stroke="#555b61" stroke-width="1.25"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="324" viewBox="0 0 670 324" role="img" aria-labelledby="t d">
+<title id="t">Engineering Features</title>
+<desc id="d">Module; Capabilities. Data processing; Temporal pairing, acquisition-group splitting, LabelMe conversion and ROI cropping. Training; Configuration-driven training, weight transfer, TensorBoard, separate validation and testing. Matching and annotation; Five algorithms, diagnostics, manual pair annotation and export. Evaluation; Mask and relation evaluation, comparisons and artifact archiving. Entry point; CLI, interactive menu and Windows BAT. Tests; 12 test files covering data processing, postprocessing, matching and evaluation</desc>
+<line x1="0" y1="5" x2="670" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="670" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Module</text>
+<text x="202.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Capabilities</text>
+<line x1="0" y1="42" x2="670" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="71.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Data processing</text>
+<text x="202.0" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Temporal pairing, acquisition-group splitting, LabelMe conversion</text>
+<text x="202.0" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">and ROI cropping</text>
+<line x1="0" y1="96" x2="670" y2="96" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="125.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Training</text>
+<text x="202.0" y="116.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Configuration-driven training, weight transfer, TensorBoard,</text>
+<text x="202.0" y="134.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">separate validation and testing</text>
+<line x1="0" y1="150" x2="670" y2="150" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="171.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Matching and annotation</text>
+<text x="202.0" y="171.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Five algorithms, diagnostics, manual pair annotation and export</text>
+<line x1="0" y1="188" x2="670" y2="188" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="209.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Evaluation</text>
+<text x="202.0" y="209.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Mask and relation evaluation, comparisons and artifact archiving</text>
+<line x1="0" y1="226" x2="670" y2="226" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="247.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Entry point</text>
+<text x="202.0" y="247.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">CLI, interactive menu and Windows BAT</text>
+<line x1="0" y1="264" x2="670" y2="264" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="293.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Tests</text>
+<text x="202.0" y="284.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">12 test files covering data processing, postprocessing, matching and</text>
+<text x="202.0" y="302.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">evaluation</text>
+<line x1="0" y1="318" x2="670" y2="318" stroke="#555b61" stroke-width="1.25"/>
+</svg>

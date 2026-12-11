@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="200" viewBox="0 0 540 200" role="img" aria-labelledby="t d">
+<title id="t">3. Mask Morphology Diagnostics and Deduplication Ablation</title>
+<desc id="d">YOLO26m-seg variant; Fragmentations; Missed Detections. Three-scale baseline; 40; 40. Three-scale + centerline; 27; 66. Three-scale + centerline and Dice; 17; 61. P2 four-scale; 41; 55</desc>
+<line x1="0" y1="5" x2="540" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="540" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">YOLO26m-seg variant</text>
+<text x="321.2" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Fragmentations</text>
+<text x="463.7" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Missed Detections</text>
+<line x1="0" y1="42" x2="540" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="63.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Three-scale baseline</text>
+<text x="321.2" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">40</text>
+<text x="463.7" y="63.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">40</text>
+<line x1="0" y1="80" x2="540" y2="80" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="101.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Three-scale + centerline</text>
+<text x="321.2" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">27</text>
+<text x="463.7" y="101.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">66</text>
+<line x1="0" y1="118" x2="540" y2="118" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="139.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Three-scale + centerline and Dice</text>
+<text x="321.2" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">17</text>
+<text x="463.7" y="139.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">61</text>
+<line x1="0" y1="156" x2="540" y2="156" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="177.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">P2 four-scale</text>
+<text x="321.2" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">41</text>
+<text x="463.7" y="177.9" text-anchor="middle" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">55</text>
+<line x1="0" y1="194" x2="540" y2="194" stroke="#555b61" stroke-width="1.25"/>
+</svg>

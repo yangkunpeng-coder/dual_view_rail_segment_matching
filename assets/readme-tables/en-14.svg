@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="637" height="178" viewBox="0 0 637 178" role="img" aria-labelledby="t d">
+<title id="t">Reproduction and Data Availability</title>
+<desc id="d">Document; Contents. Reproduction Guide; Environment, third-party versions, data preparation, training, evaluation and demo. Configuration Guide; Configuration folders and responsibilities. Showcase Guide; Selected results and legends</desc>
+<line x1="0" y1="5" x2="636.655" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="636.655" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Document</text>
+<text x="168.7" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Contents</text>
+<line x1="0" y1="42" x2="636.655" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="71.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Reproduction Guide</text>
+<text x="168.7" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Environment, third-party versions, data preparation, training,</text>
+<text x="168.7" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">evaluation and demo</text>
+<line x1="0" y1="96" x2="636.655" y2="96" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="117.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Configuration Guide</text>
+<text x="168.7" y="117.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Configuration folders and responsibilities</text>
+<line x1="0" y1="134" x2="636.655" y2="134" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="155.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Showcase Guide</text>
+<text x="168.7" y="155.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Selected results and legends</text>
+<line x1="0" y1="172" x2="636.655" y2="172" stroke="#555b61" stroke-width="1.25"/>
+</svg>

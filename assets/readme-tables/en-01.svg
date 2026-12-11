@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="705" height="408" viewBox="0 0 705 408" role="img" aria-labelledby="t d">
+<title id="t">Algorithm Overview</title>
+<desc id="d">Algorithm; Core mechanism. Single-Section
+Geometric Matching
+Baseline; Fit a lateral affine mapping from rail order and three-rail spacing ratios at 50% height;
+use ordered dynamic programming with instance skipping.. Multi-Section Layout &amp;
+Local Consensus Rail Matching
+MSLC · Current method; Combine observations at 25%, 50% and 75% heights, rail-group layout and pair-level path consensus;
+use edge-removal margins to reduce ambiguity and excessive rejection.. Global Multi-Section
+Structural Alignment
+GMSA; Compare cross-anchor span curves over 18 sections with constrained dynamic time warping;
+handle local missing instances and longitudinal sampling misalignment.. Integer-Shift Alignment
+ISA; Enumerate integer-shift hypotheses and fit lateral mappings;
+use ordered dynamic programming and alternative-partner margins for near-equally spaced rails.. Chain-Graph Matching
+CGM; Represent rails as nodes and adjacent spacing as edges;
+combine node, edge and stable large-gap evidence to resolve shifts.</desc>
+<line x1="0" y1="5" x2="705.235" y2="5" stroke="#555b61" stroke-width="1.5"/>
+<rect x="0" y="6" width="705.235" height="36" fill="#f1f3f5"/>
+<text x="12.0" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Algorithm</text>
+<text x="237.2" y="26.6" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.2" font-weight="650" fill="#30343a">Core mechanism</text>
+<line x1="0" y1="42" x2="705.235" y2="42" stroke="#555b61" stroke-width="1.25"/>
+<text x="12.0" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Single-Section</text>
+<text x="12.0" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Geometric Matching</text>
+<text x="12.0" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Baseline</text>
+<text x="237.2" y="62.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Fit a lateral affine mapping from rail order and three-rail spacing</text>
+<text x="237.2" y="80.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">ratios at 50% height;</text>
+<text x="237.2" y="98.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">use ordered dynamic programming with instance skipping.</text>
+<line x1="0" y1="114" x2="705.235" y2="114" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="143.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Multi-Section Layout &amp;</text>
+<text x="12.0" y="161.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Local Consensus Rail Matching</text>
+<text x="12.0" y="179.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">MSLC · Current method</text>
+<text x="237.2" y="134.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Combine observations at 25%, 50% and 75% heights, rail-group layout</text>
+<text x="237.2" y="152.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">and pair-level path consensus;</text>
+<text x="237.2" y="170.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">use edge-removal margins to reduce ambiguity and excessive</text>
+<text x="237.2" y="188.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">rejection.</text>
+<line x1="0" y1="204" x2="705.235" y2="204" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Global Multi-Section</text>
+<text x="12.0" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Structural Alignment</text>
+<text x="12.0" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">GMSA</text>
+<text x="237.2" y="224.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Compare cross-anchor span curves over 18 sections with constrained</text>
+<text x="237.2" y="242.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">dynamic time warping;</text>
+<text x="237.2" y="260.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">handle local missing instances and longitudinal sampling misalignment.</text>
+<line x1="0" y1="276" x2="705.235" y2="276" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="305.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Integer-Shift Alignment</text>
+<text x="12.0" y="323.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">ISA</text>
+<text x="237.2" y="296.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Enumerate integer-shift hypotheses and fit lateral mappings;</text>
+<text x="237.2" y="314.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">use ordered dynamic programming and alternative-partner margins</text>
+<text x="237.2" y="332.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">for near-equally spaced rails.</text>
+<line x1="0" y1="348" x2="705.235" y2="348" stroke="#d7dadd" stroke-width="0.7"/>
+<text x="12.0" y="368.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">Chain-Graph Matching</text>
+<text x="12.0" y="386.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="650" fill="#24292f">CGM</text>
+<text x="237.2" y="368.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">Represent rails as nodes and adjacent spacing as edges;</text>
+<text x="237.2" y="386.9" text-anchor="start" font-family="Arial, Helvetica, 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="400" fill="#24292f">combine node, edge and stable large-gap evidence to resolve shifts.</text>
+<line x1="0" y1="402" x2="705.235" y2="402" stroke="#555b61" stroke-width="1.25"/>
+</svg>
