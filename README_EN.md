@@ -23,38 +23,52 @@ This project addresses individual rail localization and separation in industrial
 
 All five geometric association methods accept instance masks from both cameras and produce ordered, partial one-to-one associations, allowing instances to remain unmatched. Select an abbreviation to inspect its implementation.
 
-<table>
-  <thead><tr><th align="left">Algorithm</th><th align="left">Mechanism &amp; Design Objective</th></tr></thead>
+<table align="center">
+  <thead><tr><th align="left">Algorithm</th><th align="left">Core mechanism</th></tr></thead>
   <tbody>
     <tr>
-      <td valign="middle"><strong>Single-Section Geometric Matching</strong><br><a href="core_algorithm/matching/rail_matching.py"><strong>Baseline</strong></a></td>
-      <td valign="middle">Fit a lateral affine mapping using rail ordering and three-rail spacing ratios at the 50% height section; solve ordered matching with instance skipping.</td>
+      <td valign="middle"><strong>Single-Section<br>Geometric Matching</strong><br><a href="core_algorithm/matching/rail_matching.py"><strong>Baseline</strong></a></td>
+      <td valign="middle">Fit a lateral affine mapping from rail order and three-rail spacing ratios at 50% height;<br>use ordered dynamic programming with instance skipping.</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>Multi-Section Layout &amp; Local Consensus Rail Matching</strong><br><a href="core_algorithm/matching/rail_matching_mslc.py"><strong>MSLC</strong></a> · <strong>Current method</strong></td>
-      <td valign="middle">Combine observations at 25%, 50% and 75% heights, rail-group layout and pair-level path consensus; use edge-removal margins to reduce ambiguity and excessive rejection.</td>
+      <td valign="middle"><strong>Multi-Section Layout &amp;<br>Local Consensus Rail Matching</strong><br><a href="core_algorithm/matching/rail_matching_mslc.py"><strong>MSLC</strong></a> · <strong>Current method</strong></td>
+      <td valign="middle">Combine observations at 25%, 50% and 75% heights, rail-group layout and pair-level path consensus;<br>use edge-removal margins to reduce ambiguity and excessive rejection.</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>Global Multi-Section Structural Alignment</strong><br><a href="core_algorithm/matching/rail_matching_gmsa.py"><strong>GMSA</strong></a></td>
-      <td valign="middle">Compare cross-anchor span curves over 18 sections with constrained dynamic time warping to handle local missing instances and longitudinal sampling misalignment.</td>
+      <td valign="middle"><strong>Global Multi-Section<br>Structural Alignment</strong><br><a href="core_algorithm/matching/rail_matching_gmsa.py"><strong>GMSA</strong></a></td>
+      <td valign="middle">Compare cross-anchor span curves over 18 sections with constrained dynamic time warping;<br>handle local missing instances and longitudinal sampling misalignment.</td>
     </tr>
     <tr>
       <td valign="middle"><strong>Integer-Shift Alignment</strong><br><a href="core_algorithm/matching/rail_matching_isa.py"><strong>ISA</strong></a></td>
-      <td valign="middle">Enumerate integer-shift hypotheses, fit lateral mappings and apply ordered dynamic programming and alternative-partner margins to resolve ambiguity in nearly equally spaced rails.</td>
+      <td valign="middle">Enumerate integer-shift hypotheses and fit lateral mappings;<br>use ordered dynamic programming and alternative-partner margins for near-equally spaced rails.</td>
     </tr>
     <tr>
       <td valign="middle"><strong>Chain-Graph Matching</strong><br><a href="core_algorithm/matching/rail_matching_cgm.py"><strong>CGM</strong></a></td>
-      <td valign="middle">Represent rails as nodes and adjacent spacing as edges; combine node, edge and stable large-gap evidence to resolve shifts.</td>
+      <td valign="middle">Represent rails as nodes and adjacent spacing as edges;<br>combine node, edge and stable large-gap evidence to resolve shifts.</td>
     </tr>
   </tbody>
 </table>
 
 ### Key Experimental Metrics
 
-| MSLC Relation F1 | MSLC Precision | Test Mask mAP50–95 | Median Matching Time |
-| :---: | :---: | :---: | :---: |
-| **91.37%** | **94.70%** | **69.34%** | **56.30 ms** |
-| Manual masks<br>33 image pairs | Manual masks<br>33 image pairs | Three-scale baseline<br>28 test images | MSLC · manual masks<br>117 non-empty pairs |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">MSLC relation<br>F1</th>
+      <th align="center">MSLC<br>precision</th>
+      <th align="center">Test Mask<br>mAP50–95</th>
+      <th align="center">Median matching<br>time</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>91.37%</strong><br><sub>Manual masks · 33 pairs</sub></td>
+      <td align="center"><strong>94.70%</strong><br><sub>Manual masks · 33 pairs</sub></td>
+      <td align="center"><strong>69.34%</strong><br><sub>Three-scale baseline · 28 test images</sub></td>
+      <td align="center"><strong>56.30 ms</strong><br><sub>MSLC · 117 non-empty pairs</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Project Highlights
 
