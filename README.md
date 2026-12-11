@@ -23,40 +23,54 @@ Industrial Computer Vision · Instance Segmentation · Geometric Matching
 
 五种几何关联方法均以南北两侧逐实例掩码为输入，输出允许跳过实例的有序一对一关系。点击算法缩写可查看对应源码。
 
-<table>
+<table align="center">
   <thead>
-    <tr><th align="left">算法名称</th><th align="left">核心原理与设计目标</th></tr>
+    <tr><th align="left">算法</th><th align="left">核心机制</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="middle"><strong>单截面几何匹配</strong><br><sub>Single-Section Geometric Matching</sub><br><a href="core_algorithm/matching/rail_matching.py"><strong>Baseline</strong></a></td>
-      <td valign="middle">利用 50% 高度截面的排列与三轨间距比例拟合横向仿射映射，通过有序动态规划完成允许跳过实例的配对。</td>
+      <td valign="middle"><strong>单截面几何匹配</strong><br><a href="core_algorithm/matching/rail_matching.py"><strong>Baseline</strong></a></td>
+      <td valign="middle">利用 50% 高度截面的排列与三轨间距比例，<br>拟合横向仿射映射；通过有序动态规划完成允许跳过实例的配对。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>多截面结构分组与局部共识钢轨匹配</strong><br><sub>Multi-Section Layout &amp; Local Consensus Rail Matching</sub><br><a href="core_algorithm/matching/rail_matching_mslc.py"><strong>MSLC</strong></a> · <strong>当前采用</strong></td>
-      <td valign="middle">融合 25%、50%、75% 截面观测、轨束分组与单条配对的路径共识，借助删边裕度降低歧义与过度拒绝。</td>
+      <td valign="middle"><strong>多截面结构分组与<br>局部共识钢轨匹配</strong><br><a href="core_algorithm/matching/rail_matching_mslc.py"><strong>MSLC</strong></a> · <strong>当前采用</strong></td>
+      <td valign="middle">融合 25%、50%、75% 截面观测、轨束分组与单条配对的路径共识，<br>借助删边裕度降低歧义与过度拒绝。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>全局多截面结构对齐</strong><br><sub>Global Multi-Section Structural Alignment</sub><br><a href="core_algorithm/matching/rail_matching_gmsa.py"><strong>GMSA</strong></a></td>
-      <td valign="middle">比较 18 个截面上的跨锚点跨度曲线，利用受约束的动态时间规整处理局部缺失与纵向采样错位。</td>
+      <td valign="middle"><strong>全局多截面结构对齐</strong><br><a href="core_algorithm/matching/rail_matching_gmsa.py"><strong>GMSA</strong></a></td>
+      <td valign="middle">比较 18 个截面上的跨锚点跨度曲线，<br>利用受约束的动态时间规整处理局部缺失与纵向采样错位。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>整数错移对齐</strong><br><sub>Integer-Shift Alignment</sub><br><a href="core_algorithm/matching/rail_matching_isa.py"><strong>ISA</strong></a></td>
-      <td valign="middle">显式枚举整列整数错移，拟合横向映射，通过有序动态规划与替代伙伴裕度判断近等距轨束的配对歧义。</td>
+      <td valign="middle"><strong>整数错移对齐</strong><br><a href="core_algorithm/matching/rail_matching_isa.py"><strong>ISA</strong></a></td>
+      <td valign="middle">显式枚举整列整数错移并拟合横向映射，<br>通过有序动态规划与替代伙伴裕度判断近等距轨束的配对歧义。</td>
     </tr>
     <tr>
-      <td valign="middle"><strong>链式图匹配</strong><br><sub>Chain-Graph Matching</sub><br><a href="core_algorithm/matching/rail_matching_cgm.py"><strong>CGM</strong></a></td>
-      <td valign="middle">将钢轨建模为节点、相邻轨距建模为边，结合节点、邻边及整束稳定大间隙证据裁决错移。</td>
+      <td valign="middle"><strong>链式图匹配</strong><br><a href="core_algorithm/matching/rail_matching_cgm.py"><strong>CGM</strong></a></td>
+      <td valign="middle">将钢轨建模为节点、相邻轨距建模为边，<br>结合节点、邻边及整束稳定大间隙证据裁决错移。</td>
     </tr>
   </tbody>
 </table>
 
 ### 核心实验指标
 
-| MSLC 关系 F1 | MSLC 精确率 | 测试 Mask mAP50–95 | 匹配函数中位耗时 |
-| :---: | :---: | :---: | :---: |
-| **91.37%** | **94.70%** | **69.34%** | **56.30 ms** |
-| 人工掩码<br>33 对图像 | 人工掩码<br>33 对图像 | 三尺度基线<br>28 张测试图 | MSLC · 人工掩码<br>117 个非空图对 |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">MSLC 关系<br>F1</th>
+      <th align="center">MSLC<br>精确率</th>
+      <th align="center">测试 Mask<br>mAP50–95</th>
+      <th align="center">匹配函数<br>中位耗时</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>91.37%</strong><br><sub>人工掩码 · 33 对图像</sub></td>
+      <td align="center"><strong>94.70%</strong><br><sub>人工掩码 · 33 对图像</sub></td>
+      <td align="center"><strong>69.34%</strong><br><sub>三尺度基线 · 28 张测试图</sub></td>
+      <td align="center"><strong>56.30 ms</strong><br><sub>MSLC · 117 个非空图对</sub></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 项目亮点
 
